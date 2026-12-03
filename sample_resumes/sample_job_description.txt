@@ -1,0 +1,3 @@
+Python Developer
+Required skills: Python, SQL, Machine Learning, Pandas, NumPy, Data Analysis, Git.
+Responsibilities: Build Python applications, clean data, and work with machine learning workflows.
